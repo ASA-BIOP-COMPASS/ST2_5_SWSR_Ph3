@@ -39,6 +39,10 @@ $$
 
 where $k$ is the number of internal knots (excluding boundary knots), $d$ is the degree (e.g., $3$ for cubic B-splines), $\gamma_j$ is the $j$-th coefficient of $\boldsymbol{\gamma}$ to be estimated, and $B^d_j(t)$ is the $j$-th B-spline basis of order $d$ defined by recursive equations from degree $0$ up to $d$. 
 
+1. First item
+2. Second item
+3. Third item
+
 ## Reference:
 
 Zhan, T., & Gu, Y. (2026). Semiparametric Weighted Spline Regression (SWSR) in Confirmatory Clinical Trials with Time-Varying Placebo Effects. Journal of Computational and Graphical Statistics, 35(1), 111-118.
