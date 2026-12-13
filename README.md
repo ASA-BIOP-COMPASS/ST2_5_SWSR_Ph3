@@ -46,7 +46,7 @@ Implementation steps of SWSR are summarized as follows.
    2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model.
    3. Compute the weight $w_i$ for patient $i$ as the inverse of the mean of squared residuals from the same group $p$ or $t$.
    4. Within each training dataset,
-      1. Fit a weighted spline regression with the working model and weights $\left\{{w}_i\right\}_{i=1}^N$. 
+      1. Fit a weighted spline regression with the working model and weights $\left({w}_i \right)_{i=1}^N$. 
       2. Compute the mean squared error (MSE) of the weighted spline regression from the corresponding validation dataset.
    5. Calculate the average of MSEs from all validation datasets for given $k_c$ and $d_c$.
    6. Select $k_s$ and $d_s$ for $s$ among $1, ..., C$ with the smallest average validation MSE.
