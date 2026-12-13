@@ -26,7 +26,16 @@ $$
 
 where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)$ is unknown. The parameter $\theta$ is interpreted as the treatment effect or treatment difference between the treatment group $t$ and the placebo group $p$. Our objectives are to test if $\theta$ is larger than zero under a specified significance level $\alpha$, and to provide a point estimation of $\theta$, based on observed data $x = \left( y_i, t_i, a_i \right)_{i=1}^N$.
 
+### 3.2. SWSR:
 
+SWSR (Semiparametric Weighted Spline Regression) to make statistical inference and hypothesis testing on $\theta$ in (\ref{equ:mean}) with a nonparametric form of $f(t)$ modeled by B-splines \citep{de1978practical}. The workflow of SWSR is streamlined in Algorithm \ref{alg_SSR}. 
+
+We first provide a short review of the B-splines, with more details that can be found in \citet{de1978practical, hastie1990generalized, marsh2001spline, fahrmeir2013regression}. The following working model of $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$ is constructed to estimate the non-linear function $f(t)$,
+\begin{equation}
+\label{eq:bs}
+\widetilde{f}(t; k, d, \boldsymbol{\gamma}) = \sum_{j=1}^{k+d+1}\gamma_j B^d_j(t),
+\end{equation}
+where $k$ is the number of internal knots (excluding boundary knots), $d$ is the degree (e.g., $3$ for cubic B-splines), $\gamma_j$ is the $j$th coefficient of $\boldsymbol{\gamma}$ to be estimated, and $B^d_j(t)$ is the $j$th B-spline basis of order $d$ defined by recursive equations from degree $0$ up to $d$ with details in \citet{de1978practical}. 
 
 ## Reference:
 
