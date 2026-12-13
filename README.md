@@ -41,8 +41,8 @@ where $k$ is the number of internal knots (excluding boundary knots), $d$ is the
 
 Implementation steps of SWSR are summarized as follows.
 1. Conduct cross-validation to select $k$ and $d$ in $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$.
-   - 1.1. Generate 5-fold cross-validation samples. 
-  1.2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model. 
+         1. Generate 5-fold cross-validation samples. 
+         2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model. 
   1.3. Compute the weight $w_i$ for patient $i$ as the inverse of the mean of squared residuals from the same group $p$ or $t$. 
 1.4. Within each training dataset,
   1.4.1. Fit a weighted spline regression with the working model and weights $\left\{{w}_i\right\}_{i=1}^N$. 
