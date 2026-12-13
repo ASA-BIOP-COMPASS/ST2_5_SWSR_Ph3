@@ -24,7 +24,7 @@ $$
 \mu_{i} = f(t_{i}) + a_i\theta, 
 $$
 
-where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)$ is unknown. The parameter $\theta$ is interpreted as the treatment effect or treatment difference between the treatment group $t$ and the placebo group $p$. Our objectives are to test if $\theta$ is larger than zero under a specified significance level $\alpha$, and to provide a point estimation of $\theta$, based on observed data $x = {y_i, t_i, a_i}_{i=1}^N$.
+where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)$ is unknown. The parameter $\theta$ is interpreted as the treatment effect or treatment difference between the treatment group $t$ and the placebo group $p$. Our objectives are to test if $\theta$ is larger than zero under a specified significance level $\alpha$, and to provide a point estimation of $\theta$, based on observed data $x = \{ y_i, t_i, a_i \}_{i=1}^N$.
 
 
 
