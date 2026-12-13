@@ -52,6 +52,17 @@ Implementation steps of SWSR are summarized as follows.
    6. Select $k_s$ and $d_s$ for $s$ among $1, ..., C$ with the smallest average validation MSE.
 2. Implement Steps 1.2, 1.3 and 1.4.1 with $\widetilde{f}(t; k_s, d_s)$ on all observed data $x = \left( y_i, t_i, a_i\right)_{i=1}^N$ to obtain $\widehat{\theta}$ and its corresponding standard error (SE). 
 
+## 4. A Case Study:
+
+### 4.1. Data:
+
+In this section, we apply SWSR to a Phase 3 clinical trial of evaluating a new treatment versus placebo in treating Hidradenitis Suppurativa (HS). The endpoint of interest is the negative percent change from baseline in total abscess and inflammatory nodule count (PCHG-AN) at Week 16, where a higher value corresponds to a better clinical response. Consider the relative month $t$ ranging from $0$ to $30$. 
+
+We assume the time-varying placebo effect $f(t)$ as
+$$
+f(t) = 0.36-0.021 \times t+0.00065 \times t^2.
+$$
+
 ## Reference:
 
 Zhan, T., & Gu, Y. (2026). Semiparametric Weighted Spline Regression (SWSR) in Confirmatory Clinical Trials with Time-Varying Placebo Effects. Journal of Computational and Graphical Statistics, 35(1), 111-118.
