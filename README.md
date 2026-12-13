@@ -64,6 +64,10 @@ $$
 
 We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set as 0.12. 
 
+### 4.2. Results:
+
+After sourcing `COMPASS_SWSR.R` in **R**, we obtain the point estimator of $\theta$ as $0.129$, and p-value as $2.8 \times 10^{-10}$ for hypothesis testing.  
+
 ## Reference:
 
 Zhan, T., & Gu, Y. (2026). Semiparametric Weighted Spline Regression (SWSR) in Confirmatory Clinical Trials with Time-Varying Placebo Effects. Journal of Computational and Graphical Statistics, 35(1), 111-118.
