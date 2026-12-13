@@ -50,7 +50,7 @@ Implementation steps of SWSR are summarized as follows.
       2. Compute the mean squared error (MSE) of the weighted spline regression from the corresponding validation dataset.
    5. Calculate the average of MSEs from all validation datasets for given $k_c$ and $d_c$.
    6. Select $k_s$ and $d_s$ for $s$ among $1, ..., C$ with the smallest average validation MSE.
-2. Implement Steps 1.2, 1.3 and 1.4.1 with $\widetilde{f}(t; k_s, d_s)$ on all observed data $x = \left\{y_i, t_i, a_i\right\}_{i=1}^N$ to obtain $\widehat{\theta}$ and its corresponding standard error (SE). 
+2. Implement Steps 1.2, 1.3 and 1.4.1 with $\widetilde{f}(t; k_s, d_s)$ on all observed data $x = \left( y_i, t_i, a_i\right)_{i=1}^N$ to obtain $\widehat{\theta}$ and its corresponding standard error (SE). 
 
 ## Reference:
 
