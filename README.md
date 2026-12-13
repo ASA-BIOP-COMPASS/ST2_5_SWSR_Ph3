@@ -41,6 +41,11 @@ where $k$ is the number of internal knots (excluding boundary knots), $d$ is the
 
 Implementation steps of SWSR are summarized as follows.
 
+1. Main item one
+   1. Sub-item one
+   2. Sub-item two
+2. Main item two
+
 1. Conduct cross-validation to select $k$ and $d$ in $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$.
          1. Generate 5-fold cross-validation samples.
          2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model.
