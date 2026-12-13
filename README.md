@@ -49,14 +49,13 @@ Implementation steps of SWSR are summarized as follows.
 1. Conduct cross-validation to select $k$ and $d$ in $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$.
    1. Generate 5-fold cross-validation samples.
    2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model.
-   
-  1.3. Compute the weight $w_i$ for patient $i$ as the inverse of the mean of squared residuals from the same group $p$ or $t$. 
-1.4. Within each training dataset,
-  1.4.1. Fit a weighted spline regression with the working model and weights $\left\{{w}_i\right\}_{i=1}^N$. 
-  1.4.2. Compute the mean squared error (MSE) of the weighted spline regression from the corresponding validation dataset.
-1.5. Calculate the average of MSEs from all validation datasets for given $k_c$ and $d_c$.
-1.6. Select $k_s$ and $d_s$ for $s$ among $1, ..., C$ with the smallest average validation MSE.
-3. Implement Steps 1.2, 1.3 and 1.4.1 with $\widetilde{f}(t; k_s, d_s)$ on all observed data $x = \left\{y_i, t_i, a_i\right\}_{i=1}^N$ to obtain $\widehat{\theta}$ and its corresponding standard error (SE). 
+   3. Compute the weight $w_i$ for patient $i$ as the inverse of the mean of squared residuals from the same group $p$ or $t$.
+   4. Within each training dataset,
+      1. Fit a weighted spline regression with the working model and weights $\left\{{w}_i\right\}_{i=1}^N$. 
+      2. Compute the mean squared error (MSE) of the weighted spline regression from the corresponding validation dataset.
+   5. Calculate the average of MSEs from all validation datasets for given $k_c$ and $d_c$.
+   6. Select $k_s$ and $d_s$ for $s$ among $1, ..., C$ with the smallest average validation MSE.
+2. Implement Steps 1.2, 1.3 and 1.4.1 with $\widetilde{f}(t; k_s, d_s)$ on all observed data $x = \left\{y_i, t_i, a_i\right\}_{i=1}^N$ to obtain $\widehat{\theta}$ and its corresponding standard error (SE). 
 
 ## Reference:
 
