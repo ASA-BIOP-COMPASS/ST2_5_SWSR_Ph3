@@ -40,6 +40,7 @@ $$
 where $k$ is the number of internal knots (excluding boundary knots), $d$ is the degree (e.g., $3$ for cubic B-splines), $\gamma_j$ is the $j$-th coefficient of $\boldsymbol{\gamma}$ to be estimated, and $B^d_j(t)$ is the $j$-th B-spline basis of order $d$ defined by recursive equations from degree $0$ up to $d$. 
 
 Implementation steps of SWSR are summarized as follows.
+
 1. Conduct cross-validation to select $k$ and $d$ in $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$.
          1. Generate 5-fold cross-validation samples. 
          2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model. 
