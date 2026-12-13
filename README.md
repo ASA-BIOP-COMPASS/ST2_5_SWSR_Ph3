@@ -56,13 +56,13 @@ Implementation steps of SWSR are summarized as follows.
 
 ### 4.1. Data:
 
-In this section, we apply SWSR to a Phase 3 clinical trial of evaluating a new treatment versus placebo in treating Hidradenitis Suppurativa (HS). The endpoint of interest is the negative percent change from baseline in total abscess and inflammatory nodule count (PCHG-AN) at Week 16, where a higher value corresponds to a better clinical response. Consider the relative month $t$ ranging from $0$ to $30$. 
-
-We assume the time-varying placebo effect $f(t)$ as
+In this section, we apply SWSR to a Phase 3 clinical trial of evaluating a new treatment versus placebo in treating Hidradenitis Suppurativa (HS). The endpoint of interest is the negative percent change from baseline in total abscess and inflammatory nodule count (PCHG-AN) at Week 16, where a higher value corresponds to a better clinical response. We assume the time-varying placebo effect $f(t)$ as
 
 $$
 f(t) = 0.36-0.021 \times t+0.00065 \times t^2.
 $$
+
+We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set as 0.12. 
 
 ## Reference:
 
