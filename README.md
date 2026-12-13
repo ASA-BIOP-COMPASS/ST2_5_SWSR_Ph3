@@ -62,11 +62,11 @@ $$
 f(t) = 0.36-0.021 \times t+0.00065 \times t^2.
 $$
 
-We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set as 0.12. 
+We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ months with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set to 0.12. 
 
 ### 4.2. Results:
 
-After sourcing `COMPASS_SWSR.R` in **R**, we obtain the point estimator of $\theta$ as $0.129$, and p-value as $2.8 \times 10^{-10}$ for hypothesis testing.  
+After sourcing `COMPASS_SWSR.R` in **R**, we obtain the point estimate of $\theta$ as $0.129$, and p-value as $2.8 \times 10^{-10}$ for hypothesis testing.  
 
 ## Reference:
 
