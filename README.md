@@ -14,7 +14,7 @@ We consider SWSR (Semiparametric Weighted Spline Regression) to make statistical
 
 Consider a two-group randomized clinical trial of a total sample size $N$ with placebo $p$ and treatment $t$. Let $a_i$ denote the treatment indicator for patient $i$ ($i = 1, ..., N$), taking a value of $1$ if randomized to treatment, and $0$ if randomized to placebo. We assume that the response $y_{i}$ for patient $i$ follows a Normal distribution, 
 
-$$ y_{i} \sim \mathcal{N}\left(\mu_{i}, \sigma_i^2\right)$$, 
+$$y_{i} \sim \mathcal{N}\left(\mu_{i}, \sigma_i^2\right)$$,  
 
 where $\sigma_i$ is equal to $\sigma_p$ if $a_i = 0$, and $\sigma_t$ if $a_i = 1$. The standard deviations $\sigma_i$'s within the same group are the same. The mean parameter $\mu_{i}$ in (\ref{equ:assump}) is defined as
 
