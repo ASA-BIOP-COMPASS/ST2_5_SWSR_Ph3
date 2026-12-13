@@ -28,20 +28,23 @@ where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)
 
 ### 3.2. SWSR:
 
-SWSR (Semiparametric Weighted Spline Regression) to make statistical inference and hypothesis testing on $\theta$ in (\ref{equ:mean}) with a nonparametric form of $f(t)$ modeled by B-splines \citep{de1978practical}. The workflow of SWSR is streamlined in Algorithm \ref{alg_SSR}. 
+SWSR (Semiparametric Weighted Spline Regression) makes statistical inference and hypothesis testing on $\theta$ with a nonparametric form of $f(t)$ modeled by B-splines. 
 
-We first provide a short review of the B-splines, with more details that can be found in \citet{de1978practical, hastie1990generalized, marsh2001spline, fahrmeir2013regression}. The following working model of $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$ is constructed to estimate the non-linear function $f(t)$,
-\begin{equation}
-\label{eq:bs}
+We first provide a short review of the B-splines, with more details that can be found in in
+De Boor (1978) and Fahrmeir et al. (2013). The following working model of $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$ is constructed to estimate the non-linear function $f(t)$,
+
+$$
 \widetilde{f}(t; k, d, \boldsymbol{\gamma}) = \sum_{j=1}^{k+d+1}\gamma_j B^d_j(t),
-\end{equation}
-where $k$ is the number of internal knots (excluding boundary knots), $d$ is the degree (e.g., $3$ for cubic B-splines), $\gamma_j$ is the $j$th coefficient of $\boldsymbol{\gamma}$ to be estimated, and $B^d_j(t)$ is the $j$th B-spline basis of order $d$ defined by recursive equations from degree $0$ up to $d$ with details in \citet{de1978practical}. 
+$$
+where $k$ is the number of internal knots (excluding boundary knots), $d$ is the degree (e.g., $3$ for cubic B-splines), $\gamma_j$ is the $j$th coefficient of $\boldsymbol{\gamma}$ to be estimated, and $B^d_j(t)$ is the $j$th B-spline basis of order $d$ defined by recursive equations from degree $0$ up to $d$. 
 
 ## Reference:
 
 Zhan, T., & Gu, Y. (2026). Semiparametric Weighted Spline Regression (SWSR) in Confirmatory Clinical Trials with Time-Varying Placebo Effects. Journal of Computational and Graphical Statistics, 35(1), 111-118.
 
+De Boor, C. (1978). A practical guide to splines. New York: springer.
 
+Fahrmeir, L., Kneib, T., Lang, S., & Marx, B. (2013). Regression: Models, Methods and Applications (pp. 349-412). Springer.
 
 
 
