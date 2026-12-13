@@ -28,8 +28,6 @@ where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)
 
 
 
-
-
 ## Reference:
 
 Zhan, T., & Gu, Y. (2026). Semiparametric Weighted Spline Regression (SWSR) in Confirmatory Clinical Trials with Time-Varying Placebo Effects. Journal of Computational and Graphical Statistics, 35(1), 111-118.
