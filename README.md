@@ -47,8 +47,8 @@ Implementation steps of SWSR are summarized as follows.
 2. Main item two
 
 1. Conduct cross-validation to select $k$ and $d$ in $\widetilde{f}(t; k, d, \boldsymbol{\gamma})$.
-         1. Generate 5-fold cross-validation samples.
-         2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model.
+   1. Generate 5-fold cross-validation samples.
+   2. For given $k_c$ and $d_c$, $c = 1, ..., C$, fit an unweighted spline regression with the model.
    
   1.3. Compute the weight $w_i$ for patient $i$ as the inverse of the mean of squared residuals from the same group $p$ or $t$. 
 1.4. Within each training dataset,
