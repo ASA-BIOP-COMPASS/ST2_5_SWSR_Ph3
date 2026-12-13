@@ -8,6 +8,24 @@ Confirmatory Phase 3 trials typically run for several years, and the underlying 
 
 We consider SWSR (Semiparametric Weighted Spline Regression) to make statistical inferences of the treatment effect with a parametric form, and model the time-varying placebo effects nonparametrically by B-splines (Zhan and Gu, 2026). SWSR has several features to be highlighted: (1) It can properly control the type I error rate at the nominal level, and can accurately estimate the treatment effect with an accurate coverage probability, especially under heteroscedasticity with unequal variances; (2) SWSR has an overall better power performance and a smaller standard error of the treatment effect estimation as compared to some alternative methods; (3) SWSR is robust to model misspecification of the time-varying effects. 
 
+## 3. Illustration of SWSR: 
+
+### 3.1. Setup:
+
+Consider a two-group randomized clinical trial of a total sample size $N$ with placebo $p$ and treatment $t$. Let $a_i$ denote the treatment indicator for patient $i$ ($i = 1, ..., N$), taking a value of $1$ if randomized to treatment, and $0$ if randomized to placebo. We assume that the response $y_{i}$ for patient $i$ follows a Normal distribution, 
+
+$$ y_{i} \sim \mathcal{N}\left(\mu_{i}, \sigma_i^2\right)$$, 
+
+where $\sigma_i$ is equal to $\sigma_p$ if $a_i = 0$, and $\sigma_t$ if $a_i = 1$. The standard deviations $\sigma_i$'s within the same group are the same. The mean parameter $\mu_{i}$ in (\ref{equ:assump}) is defined as
+
+$$
+\mu_{i} = f(t_{i}) + a_i\theta, 
+$$
+
+where $t_{i}$ is the data collection time of $y_{i}$. The function form of $f(t)$ is unknown. The parameter $\theta$ is interpreted as the treatment effect or treatment difference between the treatment group $t$ and the placebo group $p$. Our objectives are to test if $\theta$ is larger than zero under a specified significance level $\alpha$, and to provide a point estimation of $\theta$, based on observed data $x = \left\{y_i, t_i, a_i\right\}_{i=1}^N$.
+
+
+
 
 
 ## Reference:
