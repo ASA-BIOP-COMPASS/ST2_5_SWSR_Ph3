@@ -18,7 +18,7 @@ $$
 y_{i} \sim \mathcal{N}\left(\mu_{i}, \sigma_i^2\right),
 $$
 
-where $\sigma_i$ is equal to $\sigma_p$ if $a_i = 0$, and $\sigma_t$ if $a_i = 1$. The standard deviations $\sigma_i$'s within the same group are the same. The mean parameter $\mu_{i}$ in (\ref{equ:assump}) is defined as
+where $\sigma_i$ is equal to $\sigma_p$ if $a_i = 0$, and $\sigma_t$ if $a_i = 1$. The standard deviations $\sigma_i$'s within the same group are the same. The mean parameter $\mu_{i}$ is defined as
 
 $$
 \mu_{i} = f(t_{i}) + a_i\theta, 
