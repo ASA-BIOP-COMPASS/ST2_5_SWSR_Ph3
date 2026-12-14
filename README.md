@@ -71,7 +71,7 @@ We consider a Phase 3 clinical trial conducted during this time interval from $0
 
 ### 4.2. Results:
 
-After sourcing `COMPASS_SWSR.R` in **R**, we obtain the point estimate of $\theta$ as $0.129$, and p-value as $2.8 \times 10^{-10}$ for hypothesis testing.  
+By sourcing `COMPASS_SWSR.R` in **R**, we obtain the point estimate of $\theta$ as $0.129$, and p-value as $2.8 \times 10^{-10}$ for hypothesis testing.  
 
 ## Reference:
 
