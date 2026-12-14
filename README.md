@@ -62,7 +62,12 @@ $$
 f(t) = 0.36-0.021 \times t+0.00065 \times t^2.
 $$
 
-We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ months with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set to 0.12. 
+We consider a Phase 3 clinical trial conducted during this time interval from $0$ to $30$ months with $N_p = N_t = 400$ with $\sigma_p = \sigma_t = 0.3$. The treatment effect $\theta$ is set to 0.12. In the first step of SWSR, we consider four candidate sets of hyperparameters for cross-validation: 
+
+1. $k=1, d=1$,
+2. $k=1, d=2$,
+3. $k=5, d=2$,
+4. $k=5, d=3$.
 
 ### 4.2. Results:
 
