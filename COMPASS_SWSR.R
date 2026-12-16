@@ -1,5 +1,4 @@
 
-setwd("C:/Users/zhantx/OneDrive - AbbVie Inc (O365)/TZ/collaborations/_18_ASA/1_COMPASS/6_GitHub/2_ST2_5/")
 n.cluster = 2
 
 library(segmented)
