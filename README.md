@@ -4,7 +4,7 @@ Authors: Tianyu Zhan and Yihua Gu
 ## 1. The Motivating Question:
 Confirmatory Phase 3 trials typically run for several years, and the underlying placebo effect often drifts during recruitment. Reasons include evolving standard of care, seasonal effects, changes in the patient population, large fluctuations from the natural disease course, and variation in physician evaluation. Traditional analysis methods may have an inflated type I error rate and may lose power to detect a real treatment effect. 
 
-## 2. Introduction of Semiparametric Weighted Spline Regression (SWSR):
+## 2. Introduction to Semiparametric Weighted Spline Regression (SWSR):
 
 We consider SWSR (Semiparametric Weighted Spline Regression) to make statistical inferences about the treatment effect with a parametric form, and to model the time-varying placebo effects nonparametrically using B-splines (Zhan and Gu, 2026). SWSR has several features: (1) It can properly control the type I error rate at the nominal level, and can accurately estimate the treatment effect with good coverage probability, especially under heteroscedasticity with unequal variances; (2) SWSR has an overall better power performance and a smaller standard error of the treatment effect estimation as compared to some alternative methods; (3) SWSR is robust to model misspecification of the time-varying effects. 
 
